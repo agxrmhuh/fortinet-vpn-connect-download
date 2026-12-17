@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://agxrmhuh.github.io/fortinet-vpn-connect-guide/sitemap.xml
+Sitemap: https://agxrmhuh.github.io/fortinet-vpn-connect-download/sitemap.xml
