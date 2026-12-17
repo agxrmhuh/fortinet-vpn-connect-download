@@ -1,4 +1,4 @@
-# Fortinet VPN Connect 1.0.0-00C853 Download for Windows 10/11
+# Fortinet VPN Connect 1.0.0 Download for Windows 10/11
 
 ![version](https://img.shields.io/badge/version-1.0.0-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4) ![guide](https://img.shields.io/badge/guide-Windows_setup-informational)
 
