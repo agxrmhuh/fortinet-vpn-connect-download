@@ -1,4 +1,4 @@
-# Fortinet VPN Connect Download for Windows 10/11 — Setup Guide
+# Fortinet VPN Connect 1.0.0-00C853 Download for Windows 10/11
 
 ![version](https://img.shields.io/badge/version-1.0.0-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4) ![guide](https://img.shields.io/badge/guide-Windows_setup-informational)
 
@@ -52,23 +52,23 @@ More Windows package notes: [bytevelix.pro](https://bytevelix.pro/fortinet-vpn-c
 
 > Screenshots show the Windows UI; labels can vary by build.
 
-![Fortinet VPN Connect Windows UI — fc-auth.jpg](https://raw.githubusercontent.com/agxrmhuh/fortinet-vpn-connect-guide/main/docs/images/fc-auth.jpg)
+![Fortinet VPN Connect Windows UI — fc-auth.jpg](https://raw.githubusercontent.com/agxrmhuh/fortinet-vpn-connect-download/main/docs/images/fc-auth.jpg)
 
 *Fortinet VPN Connect interface screenshot (fc-auth.jpg).*
 
-![Fortinet VPN Connect Windows UI — fc-connected.jpg](https://raw.githubusercontent.com/agxrmhuh/fortinet-vpn-connect-guide/main/docs/images/fc-connected.jpg)
+![Fortinet VPN Connect Windows UI — fc-connected.jpg](https://raw.githubusercontent.com/agxrmhuh/fortinet-vpn-connect-download/main/docs/images/fc-connected.jpg)
 
 *Fortinet VPN Connect interface screenshot (fc-connected.jpg).*
 
-![Fortinet VPN Connect Windows UI — fc-main.jpg](https://raw.githubusercontent.com/agxrmhuh/fortinet-vpn-connect-guide/main/docs/images/fc-main.jpg)
+![Fortinet VPN Connect Windows UI — fc-main.jpg](https://raw.githubusercontent.com/agxrmhuh/fortinet-vpn-connect-download/main/docs/images/fc-main.jpg)
 
 *Fortinet VPN Connect interface screenshot (fc-main.jpg).*
 
-![Fortinet VPN Connect Windows UI — fc-settings.jpg](https://raw.githubusercontent.com/agxrmhuh/fortinet-vpn-connect-guide/main/docs/images/fc-settings.jpg)
+![Fortinet VPN Connect Windows UI — fc-settings.jpg](https://raw.githubusercontent.com/agxrmhuh/fortinet-vpn-connect-download/main/docs/images/fc-settings.jpg)
 
 *Fortinet VPN Connect interface screenshot (fc-settings.jpg).*
 
-![Fortinet VPN Connect Windows UI — fc-vpn.jpg](https://raw.githubusercontent.com/agxrmhuh/fortinet-vpn-connect-guide/main/docs/images/fc-vpn.jpg)
+![Fortinet VPN Connect Windows UI — fc-vpn.jpg](https://raw.githubusercontent.com/agxrmhuh/fortinet-vpn-connect-download/main/docs/images/fc-vpn.jpg)
 
 *Fortinet VPN Connect interface screenshot (fc-vpn.jpg).*
 
@@ -96,8 +96,8 @@ The gateway address, realm, and MFA policy come from your administrator. Home ro
 ## Useful Links
 
 - ⬇ **[Fortinet VPN Connect download (this site)](https://bytevelix.pro/fortinet-vpn-connect/)** — Windows package + setup notes
-- 📄 **[GitHub Pages mirror](https://agxrmhuh.github.io/fortinet-vpn-connect-guide/)** — Indexed HTML guide
-- 📦 **[Source README repo](https://github.com/agxrmhuh/fortinet-vpn-connect-guide)** — This documentation repository
+- 📄 **[GitHub Pages mirror](https://agxrmhuh.github.io/fortinet-vpn-connect-download/)** — Indexed HTML guide
+- 📦 **[Source README repo](https://github.com/agxrmhuh/fortinet-vpn-connect-download)** — This documentation repository
 
 ## Disclaimer
 
