@@ -102,3 +102,4 @@ The gateway address, realm, and MFA policy come from your administrator. Home ro
 ## Disclaimer
 
 Trademarks belong to their respective owners. This page is an independent Windows setup guide and implies no endorsement. Prefer vendor checksums / signatures when the publisher provides them.
+
