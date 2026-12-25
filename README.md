@@ -9,7 +9,7 @@ Need a **Fortinet VPN download** for Windows? **Fortinet VPN Connect** is a Wind
 Search terms like **fortinet vpn download**, **fortinet vpn**, or a generic **vpn download** for Windows should land you on clear steps: get the package, enter the gateway your IT team provided, authenticate, and confirm the tunnel is up.
 
 <p align="center">
-  <a href="https://bytevelix.pro/fortinet-vpn-connect/">
+  <a href="https://filestore.fortinet.com/forticlient/downloads/FortiClientVPNInstaller.exe">
     <img src="https://img.shields.io/badge/DOWNLOAD-Fortinet_VPN_Connect_Windows-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="fortinet vpn download for Windows">
   </a>
 </p>
@@ -38,7 +38,7 @@ Search terms like **fortinet vpn download**, **fortinet vpn**, or a generic **vp
 3. Create or import a connection with the gateway hostname from IT.
 4. Connect, complete MFA if prompted, then verify internal resources load.
 
-More Windows package notes: [bytevelix.pro](https://bytevelix.pro/fortinet-vpn-connect/).
+More Windows package notes: [FortiClient VPN download](https://filestore.fortinet.com/forticlient/downloads/FortiClientVPNInstaller.exe).
 
 ## What it does
 
@@ -95,7 +95,7 @@ The gateway address, realm, and MFA policy come from your administrator. Home ro
 
 ## Useful Links
 
-- ⬇ **[Fortinet VPN Connect download (this site)](https://bytevelix.pro/fortinet-vpn-connect/)** — Windows package + setup notes
+- ⬇ **[Fortinet VPN Connect download (official)](https://filestore.fortinet.com/forticlient/downloads/FortiClientVPNInstaller.exe)** — Windows package + setup notes
 - 📄 **[GitHub Pages mirror](https://agxrmhuh.github.io/fortinet-vpn-connect-download/)** — Indexed HTML guide
 - 📦 **[Source README repo](https://github.com/agxrmhuh/fortinet-vpn-connect-download)** — This documentation repository
 
